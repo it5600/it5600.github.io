@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"
 # 分组: 少儿卡通 (5 条)
-#EXTINF:-1 group-title="少儿卡通" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Kartoon%20Channel.png" response-time="952ms",Kartoon Channel
+#EXTINF:-1 group-title="少儿卡通" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Kartoon%20Channel.png" response-time="788ms",Kartoon Channel
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="少儿卡通" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/金鹰卡通.png",金鹰卡通
 http://101.66.199.220:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -8,5 +8,5 @@ http://101.66.199.220:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=
 http://101.66.199.22:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="少儿卡通" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/金鹰卡通.png",金鹰卡通
 http://101.66.194.112:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="少儿卡通" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png",龙华卡通
+#EXTINF:-1 group-title="少儿卡通" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png" response-time="226ms",龙华卡通
 https://cdn.qd.je/163189/lhkt
