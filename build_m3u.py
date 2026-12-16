@@ -13,6 +13,8 @@
   PROBE_WORKERS    并发探测线程数，默认 24
   DISABLE_PROBE    设为 1 则跳过主动测活（仅用源站 response-time），便于离线构建
   SOFT_PROBE       设为 1 则测活仅用于排序/标注，绝不剔除线路（适合海外 Actions 防误杀）
+  GH_MIRROR        开源镜像前缀，默认 https://gh-proxy.com/ （国内加速拉 raw 源）；设为空串则直连
+  GH_MIRROR_FIRST  设为 1 则镜像优先、直连兜底；默认 0（直连优先、镜像兜底）
 """
 import os
 import re
@@ -45,6 +47,12 @@ PROBE_TIMEOUT = int(os.environ.get("PROBE_TIMEOUT", "8"))
 PROBE_WORKERS = int(os.environ.get("PROBE_WORKERS", "24"))
 DISABLE_PROBE = os.environ.get("DISABLE_PROBE", "0") == "1"
 SOFT_PROBE = os.environ.get("SOFT_PROBE", "0") == "1"  # 测活但不剔除（海外环境防误杀）
+# 开源镜像加速：国内网络直连 raw 常仅 1KB/s，走 gh-proxy 镜像可达实时且无缓存。
+# 默认直连优先（海外 Actions 本就快），失败再走镜像；国内本地跑可设 GH_MIRROR_FIRST=1 镜像优先。
+GH_MIRROR = os.environ.get("GH_MIRROR", "https://gh-proxy.com/").strip()
+if GH_MIRROR and not GH_MIRROR.endswith("/"):
+    GH_MIRROR += "/"
+GH_MIRROR_FIRST = os.environ.get("GH_MIRROR_FIRST", "0") == "1"
 MAX_FAIL_STRIKES = 3  # 连续失败 3 次才彻底剔除，避免单次网络抖动误杀
 CST = timezone(timedelta(hours=8))
 
@@ -64,6 +72,8 @@ ICON_ALIAS = {
     "France 24 Español": "France24", "France 24 Français": "France24",
     "公視": "公视", "台視": "台视", "民視": "民视",
     "浙江卫视4K": "浙江卫视", "湖南卫视4K": "湖南卫视", "苏州4K": "苏州",
+    # 把海外 CDN 图标换成本地可直连的 gitee 镜像
+    "Astro 欢喜台": "Astro欢喜台",
 }
 # 标记：这些频道用 112114 图标服务（国内速度快，中文台覆盖全）
 LOGO_112114 = re.compile(r"(卫视|综合|新闻综合|文旅|科教|生活资讯|电影娱乐|社会经济|新闻综合|电视台|频道)$")
@@ -128,22 +138,53 @@ def map_group(name, raw_group):
     return "其他"
 
 
-def fetch(url, timeout=20):
+def _fetch_once(url, timeout):
+    """单次 GET，带 UA。"""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read().decode("utf-8", "replace")
-    except Exception:
-        m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)", url)
-        if not m:
-            raise
-        owner, repo, branch, path = m.groups()
-        api = f"https://api.github.com/repos/{owner}/{repo}/contents/{path}?ref={branch}"
-        req2 = urllib.request.Request(api, headers={
-            "User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"})
-        with urllib.request.urlopen(req2, timeout=timeout) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        return base64.b64decode(data["content"]).decode("utf-8", "replace")
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def _fetch_via_api(url, timeout):
+    """raw 直连/镜像都失败时的最后兜底：GitHub contents API（base64）。"""
+    m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)", url)
+    if not m:
+        raise RuntimeError("no api fallback for " + url)
+    owner, repo, branch, path = m.groups()
+    api = f"https://api.github.com/repos/{owner}/{repo}/contents/{path}?ref={branch}"
+    req2 = urllib.request.Request(api, headers={
+        "User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req2, timeout=timeout) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    return base64.b64decode(data["content"]).decode("utf-8", "replace")
+
+
+def fetch(url, timeout=20):
+    """拉取源：按配置在直连与开源镜像间切换，全程失败再走 contents API。
+    - 海外 Actions：默认直连优先（本机 raw 本就快），失败走镜像。
+    - 国内本地：设 GH_MIRROR_FIRST=1 镜像优先，显著提速。
+    """
+    is_raw = url.startswith("https://raw.githubusercontent.com/")
+    mirror_url = (GH_MIRROR + url) if (GH_MIRROR and is_raw) else None
+
+    def direct():
+        return _fetch_once(url, timeout)
+
+    def mirror():
+        if not mirror_url:
+            raise RuntimeError("mirror disabled")
+        # 镜像给稍短超时，失败快速回落
+        return _fetch_once(mirror_url, min(timeout, 15))
+
+    order = [mirror, direct] if (GH_MIRROR_FIRST and mirror_url) else [direct, mirror]
+    if not mirror_url:
+        order = [direct]
+    for fn in order:
+        try:
+            return fn()
+        except Exception:
+            continue
+    return _fetch_via_api(url, timeout)
 
 
 def load_icon_names():
