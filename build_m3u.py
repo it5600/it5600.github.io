@@ -52,22 +52,66 @@ FOUR_K = re.compile(r"(^|[^a-z])4k|2160|uhd", re.I)
 # 精确排除词：用词边界，避免误伤（如 "bet" 不误伤 "better"）
 DENY_NAME = re.compile(r"(?:^|\W)(成人|18\+|porn|adult|色情|偷拍|博彩|赌博|casino|彩票)(?:\W|$)", re.I)
 
-GROUP_ORDER = ["4K", "央视", "卫视", "体育", "国际港澳台", "地方", "影视娱乐", "少儿卡通", "其他"]
+GROUP_ORDER = ["4K", "央视", "卫视", "体育", "国际港澳台", "地方", "影视娱乐", "少儿卡通", "新闻财经", "其他"]
+
+# 国际/海外频道图标别名 -> myTVlogo 文件名（gitee 国内直连）
+# 仅映射图标库中真实存在的文件，避免 404
+ICON_ALIAS = {
+    "Al Jazeera English": "Al Jazeera Eng", "Arirang": "ARIRANG", "CNA": "CNA",
+    "Bloomberg TV Asia": "Bloomberg TV", "Bloomberg TV Europe": "Bloomberg TV",
+    "Bloomberg TV US": "Bloomberg TV", "CGTN Documentary": "CGTN",
+    "DW English": "DW德国之声", "CNN": "CNN", "France 24 English": "France24",
+    "France 24 Español": "France24", "France 24 Français": "France24",
+    "公視": "公视", "台視": "台视", "民視": "民视",
+    "浙江卫视4K": "浙江卫视", "湖南卫视4K": "湖南卫视", "苏州4K": "苏州",
+}
+# 标记：这些频道用 112114 图标服务（国内速度快，中文台覆盖全）
+LOGO_112114 = re.compile(r"(卫视|综合|新闻综合|文旅|科教|生活资讯|电影娱乐|社会经济|新闻综合|电视台|频道)$")
+
+def resolve_logo(name, existing, name_set):
+    """补全频道图标：已有则保留 -> 别名映射 -> 112114 中文台兜底。"""
+    if existing:
+        return existing
+    if name in ICON_ALIAS:
+        want = ICON_ALIAS[name].upper()
+        for n in name_set:
+            if n.upper() == want:
+                return f"https://gitee.com/mytv-android/myTVlogo/raw/main/img/{n}.png"
+    base = re.sub(r"\s*4[Kk]$", "", name).strip()
+    for n in name_set:
+        if n.upper() == name.upper() or n.upper() == base.upper():
+            return f"https://gitee.com/mytv-android/myTVlogo/raw/main/img/{n}.png"
+    # 中文地方台/卫视用 112114（国内 EPG 官方图标服务）
+    if LOGO_112114.search(name) and re.search(r"[\u4e00-\u9fa5]", name):
+        import urllib.parse
+        return "https://epg.112114.xyz/logo/" + urllib.parse.quote(name) + ".png"
+    return ""
 
 def map_group(name, raw_group):
-    """把 28 种杂乱 group-title 统一到标准分类。"""
+    """把杂乱 group-title 统一到标准分类（v3：修体育误判 + 细化新闻财经）。"""
     g = (raw_group or "").strip()
     n = name
     if FOUR_K.search(n):
         return "4K"
+    # 体育优先判定（含英文体育台）——必须在央视之前，避免 CCTV5 被央视截走
+    if (re.search(r"体育|sport|nhl|nba|nfl|fifa|racing|poker|pac-?12|"
+                  r"accdn|bein|outdoor|tennis|flo ?racing|fuel ?tv|mtrspt|"
+                  r"world of freesports|trace sport|sky racing", n, re.I)
+        or re.match(r"^CCTV5", n, re.I)):
+        return "体育"
+    # 明确的地方台名优先归"地方"（避免被新闻/财经关键词误拦）
+    if re.search(r"(洛阳|苏州|西宁|海东|格尔木|德化|新闻综合|科教|文化生活|生活资讯|社会经济|电影娱乐)", n):
+        return "地方"
+    # 新闻财经
+    if re.search(r"新闻|news|财经|bloomberg|金融|资讯台|cgtn|cna|dw|france ?24|"
+                 r"al jazeera|trt world|阿联酋|半岛", n, re.I) and "卫视" not in n:
+        return "新闻财经"
     # 央视：各种写法 + CCTV 开头 + 空分组里的 CCTV-x
     if g in ("央视频道", "央视", "CCTV", "General", "News") or re.match(r"^CCTV[\-\d]", n, re.I):
         return "央视"
-    if g in ("体育频道",) or re.search(r"体育|CCTV5", n):
-        return "体育"
     if g in ("卫视频道", "卫视台", "卫视", "其他频道"):
         return "卫视" if "卫视" in n or "凤凰" in n else "影视娱乐"
-    if g in ("卡通频道", "少儿"):
+    if g in ("卡通频道", "少儿") or re.search(r"卡通|少儿|儿童|kartoon|cartoon", n, re.I):
         return "少儿卡通"
     if g in ("香港", "台湾", "国际", "马来西亚", "新加坡", "韩国") or g in ("文旅",):
         return "国际港澳台"
@@ -75,6 +119,9 @@ def map_group(name, raw_group):
         return "影视娱乐"
     # 省级地方台：分组名是省份且频道名带该省地名
     if g in ("江苏", "河南", "青海", "福建", "湖南台"):
+        return "地方"
+    # 地名类地方台兜底
+    if re.search(r"(洛阳|苏州|西宁|海东|格尔木|德化|新闻综合|科教|文化生活|生活资讯|社会经济|电影娱乐)", n):
         return "地方"
     if not g:
         return "央视" if re.match(r"^CCTV", n, re.I) else "其他"
@@ -99,6 +146,21 @@ def fetch(url, timeout=20):
         return base64.b64decode(data["content"]).decode("utf-8", "replace")
 
 
+def load_icon_names():
+    """加载 myTVlogo 图标库文件名集合（用于补全缺失图标）。"""
+    p = os.path.join(CACHE_DIR, "mytvlogo_index.json")
+    if not os.path.exists(p):
+        return set()
+    try:
+        data = json.load(open(p, encoding="utf-8"))
+        return {re.sub(r"\.(png|jpg|webp)$", "", x["name"], flags=re.I)
+                for x in data if x["name"].lower().endswith((".png", ".jpg", ".webp"))}
+    except Exception:
+        return set()
+
+
+ICON_NAMES = load_icon_names()
+
 def parse_m3u(text, src_tag):
     out, cur = [], None
     for line in text.splitlines():
@@ -111,11 +173,12 @@ def parse_m3u(text, src_tag):
             if src_ms == 120:  # best-fan 的未测速占位值
                 src_ms = 9000
             name = line.rsplit(",", 1)[-1].strip()
+            raw_logo = logo.group(1) if logo else ""
             cur = {
                 "name": name,
                 "raw_group": group.group(1) if group else "",
                 "group": map_group(name, group.group(1) if group else ""),
-                "logo": logo.group(1) if logo else "",
+                "logo": resolve_logo(name, raw_logo, ICON_NAMES),
                 "is4k": bool(FOUR_K.search(name)),
                 "src_ms": src_ms,
             }
@@ -262,7 +325,7 @@ def main():
 
     alive_cnt = sum(1 for e in final if probe_ms.get(e["url"], (False,))[0])
     header = [
-        "#EXTM3U",
+        '#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://live.fanmingming.com/e.xml"',
         f"# 生成时间: {now.strftime('%Y-%m-%d %H:%M:%S')} (UTC+8)",
         f"# 频道 {channel_count} | 4K {fourk_count} | 线路 {len(final)} | 实测可用 {alive_cnt}",
         f"# 分组: {' / '.join(GROUP_ORDER)}",
@@ -293,12 +356,13 @@ def main():
 
     # 4K 专版
     with open(os.path.join(OUT_DIR, "4k.m3u"), "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n# 4K 频道专版\n")
+        f.write('#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"\n# 4K 频道专版\n')
         for e in final:
             if e["is4k"]:
                 p = probe_ms.get(e["url"])
                 rt = f' response-time="{p[1]}ms"' if p and p[0] else ""
-                f.write(f'#EXTINF:-1 group-title="4K"{rt},{e["name"]}\n{e["url"]}\n')
+                lg = f' tvg-logo="{e["logo"]}"' if e["logo"] else ""
+                f.write(f'#EXTINF:-1 group-title="4K"{lg}{rt},{e["name"]}\n{e["url"]}\n')
 
     # 分组版：每个分组单独一个 m3u，播放器可按组订阅
     for g in GROUP_ORDER:
@@ -307,11 +371,12 @@ def main():
             continue
         safe = re.sub(r"[^\w\u4e00-\u9fa5]", "", g)
         with open(os.path.join(OUT_DIR, f"group_{safe}.m3u"), "w", encoding="utf-8") as f:
-            f.write(f"#EXTM3U\n# 分组: {g} ({len(ge)} 条)\n")
+            f.write(f'#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"\n# 分组: {g} ({len(ge)} 条)\n')
             for e in ge:
                 p = probe_ms.get(e["url"])
                 rt = f' response-time="{p[1]}ms"' if p and p[0] else ""
-                f.write(f'#EXTINF:-1 group-title="{g}"{rt},{e["name"]}\n{e["url"]}\n')
+                lg = f' tvg-logo="{e["logo"]}"' if e["logo"] else ""
+                f.write(f'#EXTINF:-1 group-title="{g}"{lg}{rt},{e["name"]}\n{e["url"]}\n')
 
     # 频道清单 + 测速报告
     with open(os.path.join(OUT_DIR, "channels.txt"), "w", encoding="utf-8") as f:
