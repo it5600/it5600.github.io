@@ -1,120 +1,120 @@
 #EXTM3U
 # 分组: 央视 (59 条)
-#EXTINF:-1 group-title="央视",CCTV1
-http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 group-title="央视",CCTV1
-http://122.136.195.178:8085/hls/1/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV1
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV1
 http://192.151.150.154/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV10
-http://124.228.160.215:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV10
+#EXTINF:-1 group-title="央视" response-time="128ms",CCTV-1 (720p)
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="513ms",CCTV1
+http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="央视" response-time="128ms",CCTV-10 (720p)
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="423ms",CCTV10
 http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV10
-http://112.99.193.34:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV11
-http://124.228.160.215:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV11
-http://112.99.193.34:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV11
-http://122.136.195.178:8085/hls/11/index.m3u8
+#EXTINF:-1 group-title="央视" response-time="495ms",CCTV10
+http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV11
+http://192.151.150.154/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="127ms",CCTV-11 (720p)
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="485ms",CCTV11
+http://124.90.45.52:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV-12 (720p)
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="193ms",CCTV12
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
 #EXTINF:-1 group-title="央视",CCTV12
 http://101.66.199.220:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV12
-http://124.228.160.215:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV12
-http://112.99.193.34:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="128ms",CCTV-13 (720p)
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="182ms",CCTV13
+http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视",CCTV13
 http://101.66.199.220:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV13
-http://110.72.84.47:808/hls/106/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV13
-http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV14
-http://101.66.199.11:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV14
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV-14 (1080p)
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="133ms",CCTV14
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV14
-http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV-14少儿
+http://101.66.199.11:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="央视" response-time="701ms",CCTV-14少儿
 http://113.25.252.226:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="136ms",CCTV15
+http://107.150.60.122/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV15
 http://101.66.199.220:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="央视",CCTV15
-http://124.228.160.215:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV15
 http://101.66.199.22:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV16
-http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV16
-http://122.136.195.178:8085/hls/16/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-16
+#EXTINF:-1 group-title="央视" response-time="128ms",CCTV-16
 http://173.208.234.146/live/cctv16.m3u8
-#EXTINF:-1 group-title="央视",CCTV17
-http://104.152.209.49:8181/720p/cctv17.m3u8
-#EXTINF:-1 group-title="央视",CCTV17
-http://122.136.195.178:8085/hls/17/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV17
+#EXTINF:-1 group-title="央视" response-time="182ms",CCTV16
+http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="央视" response-time="411ms",CCTV16
+http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="125ms",CCTV17
+http://192.151.150.154/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="127ms",CCTV-17 (1080p)
+http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="136ms",CCTV17
 http://173.208.212.130:8181/720p/cctv17hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 group-title="央视" response-time="583ms",CCTV-1综合
 http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV2
-http://104.152.209.49:8181/720p/cctv2.m3u8
-#EXTINF:-1 group-title="央视",CCTV2
-http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV2
-http://122.136.195.178:8085/hls/2/index.m3u8
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV-2 (720p)
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="483ms",CCTV2
+http://124.90.45.52:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="508ms",CCTV2
+http://36.136.38.87:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="128ms",CCTV3
+http://173.208.234.146/live/cctv3.m3u8
+#EXTINF:-1 group-title="央视" response-time="135ms",CCTV-3 (720p)
+http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV3
 http://101.66.199.220:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV3
-http://112.27.145.212:9902/tsfile/live/1502_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV3
-http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV4
-http://104.152.209.49:8181/720p/cctv4.m3u8
-#EXTINF:-1 group-title="央视",CCTV4
+#EXTINF:-1 group-title="央视" response-time="124ms",CCTV4
+http://173.208.234.146/live/cctv4.m3u8
+#EXTINF:-1 group-title="央视" response-time="135ms",CCTV4
 http://107.150.60.122/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV4
-http://110.72.84.64:808/hls/113/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV4K
-http://104.152.209.49:8181/720p/cctv4k.m3u8
-#EXTINF:-1 group-title="央视",CCTV4K
-http://107.150.60.122/live/cctv4k.m3u8
-#EXTINF:-1 group-title="央视",CCTV4K
+#EXTINF:-1 group-title="央视" response-time="182ms",CCTV4
+http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV4K
 http://198.204.228.26/live/cctv4k.m3u8
-#EXTINF:-1 group-title="央视",CCTV5
+#EXTINF:-1 group-title="央视" response-time="127ms",CCTV4K
+http://107.150.60.122/live/cctv4k.m3u8
+#EXTINF:-1 group-title="央视" response-time="182ms",CCTV4K
+http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
+#EXTINF:-1 group-title="央视" response-time="181ms",CCTV-5
+http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视" response-time="188ms",CCTV-5
+http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="央视" response-time="307ms",CCTV5
 http://104.152.209.49:8181/720p/cctv5p.m3u8
-#EXTINF:-1 group-title="央视",CCTV5
-http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV5
-http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV5+
+#EXTINF:-1 group-title="央视" response-time="564ms",CCTV5+
 http://124.228.160.215:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV5+
-http://116.77.33.98:44330/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV5+
+#EXTINF:-1 group-title="央视" response-time="615ms",CCTV5+
 http://45.192.97.170:8880/play/1837.m3u8
-#EXTINF:-1 group-title="央视",CCTV6
+#EXTINF:-1 group-title="央视" response-time="705ms",CCTV5+
+http://116.77.33.98:44330/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="央视" response-time="127ms",CCTV6
 http://107.150.60.122/live/cctv6hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV6
-http://112.99.193.34:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV6
-http://113.26.251.182:8009/hls/6/index.m3u8
+#EXTINF:-1 group-title="央视" response-time="127ms",CCTV-6 (1080p)
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 group-title="央视" response-time="483ms",CCTV6
+http://113.90.154.189:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV-7 (720p)
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="央视" response-time="133ms",CCTV7
+http://173.208.234.146/live/cctv7.m3u8
 #EXTINF:-1 group-title="央视",CCTV7
 http://101.66.199.220:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV7
-http://104.152.209.49:8181/720p/cctv7.m3u8
-#EXTINF:-1 group-title="央视",CCTV7
-http://107.150.60.122/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV8
-http://124.228.160.215:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV8
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV8
+http://173.208.234.146/live/cctv8.m3u8
+#EXTINF:-1 group-title="央视" response-time="126ms",CCTV8
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 group-title="央视" response-time="135ms",CCTV8
 http://107.150.60.122/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="央视",CCTV8
-http://122.136.195.178:8085/hls/8/index.m3u8
+#EXTINF:-1 group-title="央视" response-time="125ms",CCTV9
+http://173.208.234.146/live/cctv9.m3u8
 #EXTINF:-1 group-title="央视",CCTV9
 http://101.66.199.11:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="央视",CCTV9
 http://101.66.199.220:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视",CCTV9
-http://107.150.60.122/live/cctv9hd.m3u8
