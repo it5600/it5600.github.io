@@ -1,0 +1,26 @@
+#EXTM3U
+# 分组: 地方 (12 条)
+#EXTINF:-1 group-title="地方" response-time="310ms",德化电视台
+https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+#EXTINF:-1 group-title="地方" response-time="221ms",格尔木新闻综合
+https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
+#EXTINF:-1 group-title="地方" response-time="35ms",洛阳文旅
+https://live.lytv.com.cn/live/LYTV3.m3u8
+#EXTINF:-1 group-title="地方" response-time="54ms",洛阳新闻综合
+https://live.lytv.com.cn/live/LYTV1.m3u8
+#EXTINF:-1 group-title="地方" response-time="35ms",洛阳科教
+https://live.lytv.com.cn/live/LYTV2.m3u8
+#EXTINF:-1 group-title="地方" response-time="125ms",海东综合频道
+https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
+#EXTINF:-1 group-title="地方" response-time="186ms",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+#EXTINF:-1 group-title="地方" response-time="200ms",苏州新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+#EXTINF:-1 group-title="地方" response-time="42ms",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 group-title="地方" response-time="101ms",苏州电影娱乐
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 group-title="地方" response-time="210ms",苏州社会经济
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 group-title="地方",西宁新闻综合
+https://liveout.xntv.tv/a65jur/96iln2.m3u8
