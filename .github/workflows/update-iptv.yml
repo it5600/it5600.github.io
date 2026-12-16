@@ -5,6 +5,11 @@ on:
     # 每天 UTC 22:00 = 北京时间 06:00
     - cron: '0 22 * * *'
   workflow_dispatch:
+    inputs:
+      active_probe:
+        description: '海外IP主动测活(国内源易误杀,一般不用)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,17 +30,21 @@ jobs:
         with:
           python-version: '3.11'
 
+      # 默认 DISABLE_PROBE=1：GitHub 海外 IP 测国内 IPTV 源会大量超时误杀，
+      # 因此云端只用源站自带的 response-time（best-fan 每日在国内校验）+ 分组去重。
+      # 主动测活请在本地国内网络运行（见 build_m3u.py 顶部说明）。
       - name: Build playlist
         env:
           OUT_DIR: iptv
           KEEP_PER_CHANNEL: '3'
+          DISABLE_PROBE: ${{ inputs.active_probe && '0' || '1' }}
         run: python build_m3u.py
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add iptv/live.m3u iptv/4k.m3u iptv/channels.txt iptv/summary.json
+          git add iptv/*.m3u iptv/*.txt iptv/*.json
           if git diff --cached --quiet; then
             echo "No changes, skip commit."
           else
