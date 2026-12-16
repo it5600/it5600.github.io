@@ -30,15 +30,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      # 默认 DISABLE_PROBE=1：GitHub 海外 IP 测国内 IPTV 源会大量超时误杀，
-      # 因此云端只用源站自带的 response-time（best-fan 每日在国内校验）+ 分组去重。
-      # 主动测活请在本地国内网络运行（见 build_m3u.py 顶部说明）。
+      # SOFT_PROBE=1：海外 IP 会测活并写入 response-time 用于排序/标注，
+      # 但不剔除线路（避免误杀国内源）。本地国内网络可用 DISABLE_PROBE=0 硬剔除失效线路。
       - name: Build playlist
         env:
           OUT_DIR: iptv
           KEEP_PER_CHANNEL: '3'
-          DISABLE_PROBE: ${{ inputs.active_probe && '0' || '1' }}
-        run: python build_m3u.py
+          SOFT_PROBE: '1'
+        run: |
+          if [ "${{ inputs.active_probe }}" = "true" ]; then
+            DISABLE_PROBE=0 python build_m3u.py
+          else
+            SOFT_PROBE=1 python build_m3u.py
+          fi
 
       - name: Commit and push
         run: |
