@@ -3,20 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>zym.loc.cc</title>
+<title>zym.loc.cc · 直播源订阅中心</title>
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;text-align:center}
-.box{padding:2.5rem 3rem;border:1px solid rgba(255,255,255,.25);border-radius:16px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
-h1{font-size:2.2rem;margin:0 0 .6rem;letter-spacing:1px}
-p{opacity:.82;margin:.4rem 0;font-size:1rem}
-code{background:rgba(255,255,255,.14);padding:.15rem .5rem;border-radius:6px}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;padding:2rem 1rem;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:2rem;margin:0 0 .3rem;letter-spacing:1px}
+.sub{opacity:.75;margin:0 0 2rem;font-size:.95rem}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1.4rem 1.6rem;margin-bottom:1.2rem;backdrop-filter:blur(6px)}
+.card h2{font-size:1.15rem;margin:0 0 .9rem;display:flex;align-items:center;gap:.5rem}
+.badge{font-size:.7rem;background:rgba(255,255,255,.15);padding:.15rem .5rem;border-radius:20px;font-weight:400}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.5rem 0}
+a.u{flex:1;min-width:240px;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:.6rem .8rem;color:#7fe7ff;text-decoration:none;font-family:ui-monospace,monospace;font-size:.85rem;word-break:break-all}
+a.u:hover{background:rgba(0,0,0,.4)}
+button{background:#2c7a7b;color:#fff;border:0;border-radius:8px;padding:.6rem .9rem;cursor:pointer;font-size:.82rem;white-space:nowrap}
+button:hover{background:#285e5e}
+.note{font-size:.82rem;opacity:.7;margin-top:.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem}
+.grid a{background:rgba(255,255,255,.08);border-radius:8px;padding:.55rem .7rem;color:#fff;text-decoration:none;font-size:.85rem;display:flex;justify-content:space-between}
+.grid a:hover{background:rgba(255,255,255,.16)}
+.tag{opacity:.55;font-size:.75rem}
+code{background:rgba(255,255,255,.13);padding:.1rem .4rem;border-radius:5px}
+footer{text-align:center;opacity:.55;font-size:.78rem;margin-top:2rem}
 </style>
 </head>
 <body>
-<div class="box">
+<div class="wrap">
 <h1>zym.loc.cc</h1>
-<p>站点已上线 · Powered by GitHub Pages</p>
-<p>托管于 <code>Cloudflare</code> · 解析指向 <code>GitHub Pages</code></p>
+<p class="sub">每日自动更新 · 196 频道 · 10 分组 · 图标齐全 · 含 EPG 节目单</p>
+
+<div class="card">
+<h2>📺 主订阅地址 <span class="badge">三线路可选</span></h2>
+<div class="row"><a class="u" id="u1" href="https://zym.loc.cc/iptv/live.m3u">https://zym.loc.cc/iptv/live.m3u</a><button copy-btn data-t="u1">复制</button></div>
+<div class="row"><a class="u" id="u2" href="https://cdn.jsdelivr.net/gh/it5600/it5600.github.io@main/iptv/live.m3u">https://cdn.jsdelivr.net/gh/it5600/it5600.github.io@main/iptv/live.m3u</a><button copy-btn data-t="u2">复制</button></div>
+<div class="row"><a class="u" id="u3" href="https://it5600.github.io/iptv/live.m3u">https://it5600.github.io/iptv/live.m3u</a><button copy-btn data-t="u3">复制</button></div>
+<p class="note">任选一条导入播放器。国内优先第一条；若波动切换第二条（jsDelivr 加速）。</p>
 </div>
+
+<div class="card">
+<h2>🎯 精选列表</h2>
+<div class="row"><a class="u" id="u4" href="https://zym.loc.cc/iptv/4k.m3u">https://zym.loc.cc/iptv/4k.m3u（4K 专版）</a><button copy-btn data-t="u4">复制</button></div>
+<div class="grid">
+<a href="https://zym.loc.cc/iptv/group_4K.m3u">4K <span class="tag">4</span></a>
+<a href="https://zym.loc.cc/iptv/group_央视.m3u">央视 <span class="tag">19</span></a>
+<a href="https://zym.loc.cc/iptv/group_卫视.m3u">卫视 <span class="tag">36</span></a>
+<a href="https://zym.loc.cc/iptv/group_体育.m3u">体育 <span class="tag">19</span></a>
+<a href="https://zym.loc.cc/iptv/group_新闻财经.m3u">新闻财经 <span class="tag">22</span></a>
+<a href="https://zym.loc.cc/iptv/group_国际港澳台.m3u">国际港澳台 <span class="tag">34</span></a>
+<a href="https://zym.loc.cc/iptv/group_地方.m3u">地方 <span class="tag">12</span></a>
+<a href="https://zym.loc.cc/iptv/group_影视娱乐.m3u">影视娱乐 <span class="tag">47</span></a>
+<a href="https://zym.loc.cc/iptv/group_少儿卡通.m3u">少儿卡通 <span class="tag">3</span></a>
+</div>
+<p class="note">分组频道数每日浮动，以 <a href="https://zym.loc.cc/iptv/summary.json" style="color:#7fe7ff">summary.json</a> 实时数据为准。</p>
+</div>
+
+<div class="card">
+<h2>📋 信息与诊断</h2>
+<div class="grid">
+<a href="https://zym.loc.cc/iptv/channels.txt">频道清单 <span class="tag">txt</span></a>
+<a href="https://zym.loc.cc/iptv/summary.json">测速报告 <span class="tag">json</span></a>
+</div>
+</div>
+
+<div class="card">
+<h2>📱 导入方法</h2>
+<p class="note" style="margin-top:0">
+<b>手机</b>：TiviMax / M3UAndroid / APTV → 添加播放列表 → 输入上方地址。<br>
+<b>电脑</b>：VLC → 媒体 → 打开网络串流 → 粘贴地址。<br>
+<b>电视</b>：播放器自定义源 → 填 URL。列表已内置 EPG 节目单与频道图标，导入即显示。
+</p>
+</div>
+
+<div class="card">
+<h2>⏱ 更新与稳定性</h2>
+<p class="note" style="margin-top:0">
+每天北京时间 <code>06:00</code> 自动重拉上游 + 测速排序 + 发布。个别频道临时不可播属正常，同频道保留最多 3 条备用线路可切换。源仅供个人学习使用。
+</p>
+</div>
+
+<footer>Powered by GitHub Pages · DNS hosted on Cloudflare · 每日自动更新</footer>
+</div>
+<script>
+document.querySelectorAll('button[copy-btn]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.getAttribute('data-t')).textContent;
+    navigator.clipboard.writeText(t).then(function(){
+      var old=b.textContent;b.textContent='已复制';setTimeout(function(){b.textContent=old},1200);
+    });
+  });
+});
+</script>
 </body>
 </html>
