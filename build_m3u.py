@@ -12,6 +12,7 @@
   PROBE_TIMEOUT    单次探测超时秒，默认 8
   PROBE_WORKERS    并发探测线程数，默认 24
   DISABLE_PROBE    设为 1 则跳过主动测活（仅用源站 response-time），便于离线构建
+  SOFT_PROBE       设为 1 则测活仅用于排序/标注，绝不剔除线路（适合海外 Actions 防误杀）
 """
 import os
 import re
@@ -43,6 +44,7 @@ KEEP_PER_CHANNEL = int(os.environ.get("KEEP_PER_CHANNEL", "3"))
 PROBE_TIMEOUT = int(os.environ.get("PROBE_TIMEOUT", "8"))
 PROBE_WORKERS = int(os.environ.get("PROBE_WORKERS", "24"))
 DISABLE_PROBE = os.environ.get("DISABLE_PROBE", "0") == "1"
+SOFT_PROBE = os.environ.get("SOFT_PROBE", "0") == "1"  # 测活但不剔除（海外环境防误杀）
 MAX_FAIL_STRIKES = 3  # 连续失败 3 次才彻底剔除，避免单次网络抖动误杀
 CST = timezone(timedelta(hours=8))
 
@@ -192,10 +194,11 @@ def main():
                 probe_ms[u] = (ok, ms, err)
                 h = health.setdefault(u, {"fail": 0, "last_ok": None, "last_ms": None})
                 if ok:
-                    h["fail"] = 0
+                    if not SOFT_PROBE:
+                        h["fail"] = 0
                     h["last_ok"] = now.isoformat()
                     h["last_ms"] = ms
-                else:
+                elif not SOFT_PROBE:
                     h["fail"] = h.get("fail", 0) + 1
                 done += 1
                 if done % 50 == 0:
@@ -206,8 +209,8 @@ def main():
     for u in urls:
         h = health.get(u, {})
         p = probe_ms.get(u)
-        if DISABLE_PROBE:
-            alive_urls.append(u)
+        if DISABLE_PROBE or SOFT_PROBE:
+            alive_urls.append(u)  # 离线/软探测模式：全部保留
             continue
         if p and p[0]:
             alive_urls.append(u)
@@ -229,9 +232,10 @@ def main():
         def rank(e):
             p = probe_ms.get(e["url"])
             if p and p[0]:
+                # 实测成功用实测延迟；软探测失败时回退源站延迟（最可信）
                 return (0, p[1], e["url"])
-            if DISABLE_PROBE:
-                return (0, e["src_ms"], e["url"])
+            if DISABLE_PROBE or SOFT_PROBE:
+                return (0, e["src_ms"], e["url"])  # 用源站 response-time 排序
             h = health.get(e["url"], {})
             last_ms = h.get("last_ms") or e["src_ms"]
             return (1, last_ms, e["url"])
@@ -262,7 +266,7 @@ def main():
         f"# 生成时间: {now.strftime('%Y-%m-%d %H:%M:%S')} (UTC+8)",
         f"# 频道 {channel_count} | 4K {fourk_count} | 线路 {len(final)} | 实测可用 {alive_cnt}",
         f"# 分组: {' / '.join(GROUP_ORDER)}",
-        f"# 测速: {'关闭(离线)' if DISABLE_PROBE else '已启用, 超时' + str(PROBE_TIMEOUT) + 's, 连续失败' + str(MAX_FAIL_STRIKES) + '次剔除'}",
+        f"# 测速: {'关闭(离线)' if DISABLE_PROBE else ('软探测(排序标注,不剔除)' if SOFT_PROBE else '硬探测(超时' + str(PROBE_TIMEOUT) + 's,连续失败' + str(MAX_FAIL_STRIKES) + '次剔除)')}",
         "# 源: best-fan/iptv-sources + akiralereal/iptv | 仅供个人学习使用",
         "",
     ]
