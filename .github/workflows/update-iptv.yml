@@ -44,6 +44,16 @@ jobs:
             SOFT_PROBE=1 python build_m3u.py
           fi
 
+      # 后处理链：build_m3u.py 只做聚合/软探测排序，需再经三步整理才能保持一致
+      # sort_channels: 央视归一 CCTV1-17 + 去 720p 变体 + 分组重排
+      # enhance_metadata: 补 tvg-name / tvg-id（显示名优先匹配）
+      # enhance_epg_51zmt: EPG 换 51zmt + 按 tvg-name 映射数字 id（须在 metadata 之后）
+      - name: Post-process playlist
+        run: |
+          python sort_channels.py iptv/live.m3u
+          python enhance_metadata.py iptv/live.m3u
+          python enhance_epg_51zmt.py iptv/live.m3u
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
