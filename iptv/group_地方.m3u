@@ -1,24 +1,24 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
 # 分组: 地方 (11 条)
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E5%BE%B7%E5%8C%96%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="306ms",德化电视台
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E5%BE%B7%E5%8C%96%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="1402ms",德化电视台
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%A0%BC%E5%B0%94%E6%9C%A8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" response-time="256ms",格尔木新闻综合
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%A0%BC%E5%B0%94%E6%9C%A8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" response-time="2271ms",格尔木新闻综合
 https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E6%96%87%E6%97%85.png" response-time="49ms",洛阳文旅
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E6%96%87%E6%97%85.png",洛阳文旅
 https://live.lytv.com.cn/live/LYTV3.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" response-time="92ms",洛阳新闻综合
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",洛阳新闻综合
 https://live.lytv.com.cn/live/LYTV1.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E7%A7%91%E6%95%99.png" response-time="93ms",洛阳科教
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B4%9B%E9%98%B3%E7%A7%91%E6%95%99.png",洛阳科教
 https://live.lytv.com.cn/live/LYTV2.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E4%B8%9C%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" response-time="271ms",海东综合频道
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E4%B8%9C%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" response-time="1712ms",海东综合频道
 https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
-#EXTINF:-1 group-title="地方" response-time="62ms",苏州文化生活
+#EXTINF:-1 group-title="地方" response-time="1112ms",苏州文化生活
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" response-time="189ms",苏州新闻综合
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" response-time="1167ms",苏州新闻综合
 https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%94%9F%E6%B4%BB%E8%B5%84%E8%AE%AF.png" response-time="39ms",苏州生活资讯
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%94%9F%E6%B4%BB%E8%B5%84%E8%AE%AF.png" response-time="1031ms",苏州生活资讯
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%94%B5%E5%BD%B1%E5%A8%B1%E4%B9%90.png" response-time="32ms",苏州电影娱乐
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%94%B5%E5%BD%B1%E5%A8%B1%E4%B9%90.png" response-time="1025ms",苏州电影娱乐
 https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%A4%BE%E4%BC%9A%E7%BB%8F%E6%B5%8E.png" response-time="175ms",苏州社会经济
+#EXTINF:-1 group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%A4%BE%E4%BC%9A%E7%BB%8F%E6%B5%8E.png" response-time="900ms",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
