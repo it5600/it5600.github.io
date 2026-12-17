@@ -1,18 +1,13 @@
 # 失效线路黑名单 - 由国内硬探测自动生成
-# 生成时间: 2026-12-18T00:18:48.469777+08:00
-# 探测 559 条，可用 498 条，失效 61 条
+# 生成时间: 2026-12-18T00:26:37.151067+08:00
+# 探测 559 条，可用 504 条，失效 55 条
 # 云端构建时按此名单剔除失效线路，保持精简版
+http://104.152.209.49:8181/720p/cctv17.m3u8
 http://104.152.209.49:8181/720p/cctv4.m3u8
-http://107.150.60.122/live/cctv13hd.m3u8
-http://116.77.33.98:44330/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-http://116.77.33.98:44330/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
-http://116.77.33.98:44330/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-http://116.77.33.98:44330/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+http://192.151.150.154/live/cctv1hd.m3u8
 http://211.72.174.95:8112/0.ts
 http://211.72.174.95:8115/0.ts
 http://211.72.174.95:8116/0.ts
-http://45.192.97.170:8880/play/1848.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 http://69.30.245.50/live/cctv6.m3u8
 http://74.91.26.218:82/live/cctv10hd.m3u8
 http://74.91.26.218:82/live/cctv11hd.m3u8
@@ -29,7 +24,6 @@ http://74.91.26.218:82/live/cctv8hd.m3u8
 http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 https://cdn.qd.je/163189/ch8
 https://cdn.qd.je/163189/chu
 https://cdn.qd.je/163189/hoy
