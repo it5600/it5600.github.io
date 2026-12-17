@@ -1,24 +1,48 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
-# 分组: 新闻财经 (11 条)
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Al Jazeera Eng.png" response-time="893ms",Al Jazeera English
+# 分组: 新闻财经 (23 条)
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Al Jazeera Eng.png" response-time="637ms",Al Jazeera English
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CGTN.png" response-time="186ms",CGTN Documentary
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Bloomberg TV.png" response-time="100ms",Bloomberg TV Asia
+https://www.bloomberg.com/media-manifest/streams/asia.m3u8
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Bloomberg TV.png" response-time="76ms",Bloomberg TV Europe
+https://www.bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Bloomberg TV.png" response-time="63ms",Bloomberg TV US
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" response-time="6510ms",CCTV-2财经
+http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CGTN.png" response-time="688ms",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CNA.png" response-time="467ms",CNA
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CNA.png" response-time="345ms",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 group-title="新闻财经" response-time="4154ms",France 24 English
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/DW德国之声.png" response-time="79ms",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 group-title="新闻财经" response-time="67ms",France 24 English
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="新闻财经" response-time="2700ms",France 24 Español
+#EXTINF:-1 group-title="新闻财经" response-time="53ms",France 24 Español
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="新闻财经" response-time="2629ms",France 24 Français
+#EXTINF:-1 group-title="新闻财经" response-time="180ms",France 24 Français
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/GB%20News.png" response-time="980ms",GB News
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/GB%20News.png" response-time="341ms",GB News
 https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Global%20News.png" response-time="1080ms",Global News
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Global%20News.png" response-time="78ms",Global News
 https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
-#EXTINF:-1 group-title="新闻财经" response-time="1008ms",NEWS1
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/HOY%E5%9B%BD%E9%99%85%E8%B4%A2%E7%BB%8F%E5%8F%B0.png",HOY国际财经台
+https://cdn.qd.je/163189/hoy76
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/HOY%E8%B5%84%E8%AE%AF%E5%8F%B0.png" response-time="353ms",HOY资讯台
+https://cdn.qd.je/163189/hoy78
+#EXTINF:-1 group-title="新闻财经" response-time="1111ms",NEWS1
 https://server1.streamssl.com/stream/news1_mid.m3u8
-#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20News.png" response-time="1511ms",RT News
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/NOW%E6%96%B0%E9%97%BB%E5%8F%B0.png" response-time="276ms",NOW新闻台
+https://cdn.qd.je/163189/now
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20News.png" response-time="881ms",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-#EXTINF:-1 group-title="新闻财经" response-time="1050ms",TRT World
+#EXTINF:-1 group-title="新闻财经" response-time="594ms",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB%E5%8F%B0.png" response-time="573ms",TVB娱乐新闻台
+https://cdn6.cc.cd/163189/ylxw
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%96%B0%E9%97%BB.png" response-time="829ms",TVB新闻
+https://cdn6.cc.cd/163189/wxxw
+#EXTINF:-1 group-title="新闻财经" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB%E5%8F%B0.png" response-time="449ms",无线新闻台
+https://cdn6.cc.cd/163189/wxxwt
+#EXTINF:-1 group-title="新闻财经",耀才财经
+https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
