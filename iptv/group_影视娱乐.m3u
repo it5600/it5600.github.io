@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
 # 分组: 影视娱乐 (29 条)
 #EXTINF:-1 group-title="影视娱乐" response-time="1665ms",Action Hollywood
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8

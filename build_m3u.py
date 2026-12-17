@@ -366,7 +366,7 @@ def main():
 
     alive_cnt = sum(1 for e in final if probe_ms.get(e["url"], (False,))[0])
     header = [
-        '#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://live.fanmingming.com/e.xml"',
+        '#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"',  # 恩山经验: 112114/fanmingming 国内超时, 51zmt 实测可用
         f"# 生成时间: {now.strftime('%Y-%m-%d %H:%M:%S')} (UTC+8)",
         f"# 频道 {channel_count} | 4K {fourk_count} | 线路 {len(final)} | 实测可用 {alive_cnt}",
         f"# 分组: {' / '.join(GROUP_ORDER)}",
@@ -397,7 +397,7 @@ def main():
 
     # 4K 专版
     with open(os.path.join(OUT_DIR, "4k.m3u"), "w", encoding="utf-8") as f:
-        f.write('#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"\n# 4K 频道专版\n')
+        f.write('#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"\n# 4K 频道专版\n')
         for e in final:
             if e["is4k"]:
                 p = probe_ms.get(e["url"])
@@ -412,7 +412,7 @@ def main():
             continue
         safe = re.sub(r"[^\w\u4e00-\u9fa5]", "", g)
         with open(os.path.join(OUT_DIR, f"group_{safe}.m3u"), "w", encoding="utf-8") as f:
-            f.write(f'#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"\n# 分组: {g} ({len(ge)} 条)\n')
+            f.write(f'#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"\n# 分组: {g} ({len(ge)} 条)\n')
             for e in ge:
                 p = probe_ms.get(e["url"])
                 rt = f' response-time="{p[1]}ms"' if p and p[0] else ""
