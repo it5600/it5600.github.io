@@ -282,6 +282,18 @@ def main():
     for e in all_entries:
         uniq.setdefault(e["url"], e)
     urls = list(uniq.keys())
+
+    # 精简版模板：剔除国内硬探测已确认失效的线路（黑名单），云端软探测不再误留
+    blacklist_file = os.environ.get("BLACKLIST_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "iptv", "blacklist.txt"))
+    if os.path.exists(blacklist_file):
+        with open(blacklist_file, "r", encoding="utf-8") as f:
+            blacklist = {line.strip() for line in f if line.strip() and not line.startswith("#")}
+        before = len(urls)
+        urls = [u for u in urls if u not in blacklist]
+        print(f"[BLACKLIST] 剔除国内探测失效线路 {before - len(urls)} 条，剩余 {len(urls)} 条", flush=True)
+    else:
+        print(f"[BLACKLIST] 未找到 {blacklist_file}，跳过过滤", flush=True)
+
     print(f"[PROBE] 待探测 {len(urls)} 条线路 (并发 {PROBE_WORKERS}, 超时 {PROBE_TIMEOUT}s)", flush=True)
 
     probe_ms = {}

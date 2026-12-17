@@ -1,12 +1,9 @@
 name: Update IPTV playlist
 
 on:
-  # 定时刷新已禁用：云端海外IP软探测会把 live.m3u 覆盖为约303条未剔除失效线路的全量版。
-  # 当前 live.m3u 固定为国内硬探测精简版(249条)，由本地维护。
-  # 如需恢复每日自动刷新，取消下面 schedule 三行注释即可。
-  # schedule:
-  #   # 每天 UTC 22:00 = 北京时间 06:00
-  #   - cron: '0 22 * * *'
+  schedule:
+    # 每天 UTC 22:00 = 北京时间 06:00
+    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       active_probe:
@@ -61,9 +58,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          # live.m3u 现由本地国内硬探测重建后手动推送维护(精简版249条)。
-          # 仅手动触发本 workflow 时才会由云端软探测重新生成并覆盖为全量版。
-          git add iptv/*.m3u iptv/*.txt iptv/*.json
+          # build_m3u.py 读取 iptv/blacklist.txt(国内硬探测失效线路)后构建，
+          # 每次自动更新均产出精简版，不再回退全量。
+          git add iptv/*.m3u iptv/*.txt iptv/*.json iptv/blacklist.txt
           if git diff --cached --quiet; then
             echo "No changes, skip commit."
           else
