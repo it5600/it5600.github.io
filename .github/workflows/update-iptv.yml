@@ -58,6 +58,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          # live_domestic.m3u 由本地国内硬探测重建后手动推送维护，云端 build 不生成也不覆盖它。
+          # 该路径不会被 build_m3u.py 写入，git add 不会改变其内容。
           git add iptv/*.m3u iptv/*.txt iptv/*.json
           if git diff --cached --quiet; then
             echo "No changes, skip commit."
