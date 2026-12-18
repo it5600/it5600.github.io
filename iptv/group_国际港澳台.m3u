@@ -1,36 +1,46 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
-# 分组: 国际港澳台 (17 条)
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Arirang.png" response-time="516ms",Arirang
+# 分组: 国际港澳台 (22 条)
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/ARIRANG.png" response-time="444ms",Arirang
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="428ms",China Travel
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AEC.png" response-time="256ms",Astro AEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AOD.png" response-time="318ms",Astro AOD
+https://cdn3.indevs.in/stream/live/aod/
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E6%AC%A2%E5%96%9C%E5%8F%B0.png" response-time="241ms",Astro 欢喜台
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E7%88%B1%E5%A5%87%E8%89%BA.png" response-time="222ms",Astro 爱奇艺
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 group-title="国际港澳台" response-time="318ms",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="175ms",CNN
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="174ms",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="242ms",Court TV
+#EXTINF:-1 group-title="国际港澳台" response-time="134ms",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="119ms",Documentary+
+#EXTINF:-1 group-title="国际港澳台" response-time="96ms",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="214ms",Gusto TV
+#EXTINF:-1 group-title="国际港澳台" response-time="138ms",Gusto TV
 https://dbrb49pjoymg4.cloudfront.net/10001/99991328/hls/playlist.m3u8?ads.xumo_channelId=99991328
-#EXTINF:-1 group-title="国际港澳台" response-time="438ms",History Hit
+#EXTINF:-1 group-title="国际港澳台" response-time="127ms",History Hit
 https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Inside%20Outside.png" response-time="320ms",Inside Outside
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Inside%20Outside.png" response-time="232ms",Inside Outside
 https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="594ms",InTravel
+#EXTINF:-1 group-title="国际港澳台" response-time="469ms",InTravel
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="496ms",NASA+
+#EXTINF:-1 group-title="国际港澳台" response-time="273ms",NASA+
 https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20Documentary.png" response-time="1744ms",RT Documentary
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20Documentary.png" response-time="882ms",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="617ms",Thai PBS
+#EXTINF:-1 group-title="国际港澳台" response-time="829ms",Thai PBS
 https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="197ms",The First
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="46ms",The First
 https://thefirst-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1514ms",TV Brics
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/TVBPlus.png" response-time="462ms",TVBPlus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1290ms",TV Brics
 https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="国际港澳台" response-time="433ms",WildEarth
+#EXTINF:-1 group-title="国际港澳台" response-time="294ms",WildEarth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/WION.png" response-time="850ms",WION
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/WION.png" response-time="39ms",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%AB%8B%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="453ms",大立电视台
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%AB%8B%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="605ms",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
