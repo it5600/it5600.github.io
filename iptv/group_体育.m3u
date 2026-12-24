@@ -11,12 +11,8 @@ http://104.152.209.49:8181/720p/cctv5p.m3u8
 http://45.192.97.170:8880/play/1837.m3u8
 #EXTINF:-1 tvg-id="FIFA+" tvg-name="FIFA+" group-title="体育" response-time="1045ms",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV" tvg-name="FUEL TV" group-title="体育" response-time="1935ms",FUEL TV
-https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 #EXTINF:-1 tvg-id="FloRacing" tvg-name="FloRacing" group-title="体育" response-time="1111ms",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="MTRSPT1" tvg-name="MTRSPT1" group-title="体育" response-time="1053ms",MTRSPT1
-https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="NHLFAST" tvg-name="NHL FAST" group-title="体育" response-time="1021ms",NHL FAST
 https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Pac-12Insider" tvg-name="Pac-12 Insider" group-title="体育" response-time="1168ms",Pac-12 Insider
@@ -27,12 +23,8 @@ https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsGrid" tvg-name="SportsGrid" group-title="体育" response-time="981ms",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-id="TennisChannelInternational" tvg-name="Tennis Channel International" group-title="体育" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Tennis%20Channel%20International.png" response-time="2528ms",Tennis Channel International
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars" tvg-name="Trace Sport Stars" group-title="体育" response-time="1259ms",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour" tvg-name="World Poker Tour" group-title="体育" response-time="1395ms",World Poker Tour
-https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports" tvg-name="World of Freesports" group-title="体育" response-time="1260ms",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/1080p-en/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra" tvg-name="beIN Sports Xtra" group-title="体育" tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/168x168.png?type=color_onBlack" response-time="1014ms",beIN Sports Xtra

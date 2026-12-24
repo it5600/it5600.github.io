@@ -1,20 +1,10 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
 #EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Arirang.png" response-time="1436ms",Arirang
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AstroAEC" tvg-name="Astro AEC" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AEC.png" response-time="1090ms",Astro AEC
-https://cdn3.indevs.in/stream/live/aec/
-#EXTINF:-1 tvg-id="AstroAOD" tvg-name="Astro AOD" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AOD.png" response-time="761ms",Astro AOD
-https://cdn3.indevs.in/stream/live/aod/
-#EXTINF:-1 tvg-id="Astro欢喜台" tvg-name="Astro 欢喜台" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E6%AC%A2%E5%96%9C%E5%8F%B0.png" response-time="1033ms",Astro 欢喜台
-https://cdn3.indevs.in/stream/live/hxt/
-#EXTINF:-1 tvg-id="Astro爱奇艺" tvg-name="Astro 爱奇艺" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E7%88%B1%E5%A5%87%E8%89%BA.png" response-time="1035ms",Astro 爱奇艺
-https://cdn3.indevs.in/stream/live/iqiyi/
 #EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="1409ms",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="ChinaTravel" tvg-name="China Travel" group-title="国际港澳台" response-time="825ms",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="CourtTV" tvg-name="Court TV" group-title="国际港澳台" response-time="3522ms",Court TV
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="Documentary+" tvg-name="Documentary+" group-title="国际港澳台" response-time="1358ms",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="GustoTV" tvg-name="Gusto TV" group-title="国际港澳台" response-time="1326ms",Gusto TV
@@ -31,8 +21,6 @@ https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="TVBrics" tvg-name="TV Brics" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1730ms",TV Brics
 https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVBPlus" group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/TVBPlus.png" response-time="1183ms",TVBPlus
-https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-id="ThaiPBS" tvg-name="Thai PBS" group-title="国际港澳台" response-time="1873ms",Thai PBS
 https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFirst" tvg-name="The First" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="1280ms",The First

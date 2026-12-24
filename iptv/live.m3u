@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
-# 优化版生成: 2026-12-24 修复实测 (云端节点, 非用户本地网络)
-# 线路 212 | 频道 140 | 4K自动采集 2026-12-24 新增4条真4K
-# 已剔除: CCTV1错台1条 + 本次超时死源3条
+# 优化版梳理: 2026-12-24 全量探测 (云端节点, 非用户本地网络)
+# 线路 191 | 频道 124 | 剔除死源23 错台/黑名单0 补充2
+# 全灭未补回: FUEL TV,MTRSPT1,Tennis Channel International,World Poker Tour,Astro AEC,Astro AOD,Astro 欢喜台,Astro 爱奇艺,Court TV,TVBPlus,Action Hollywood,LG 1 Film,MovieSphere,Sony One FAVES,Wipeout Xtra,GB News
 # === 4K ===
 #EXTINF:-1 tvg-id="LoveNature4K" tvg-name="Love Nature 4K" group-title="4K" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/479fe0d11f3f5132a3f36b617547da3b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1738776545554_LoveNature_logos_HUB_Centered.png" response-time="2101ms",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
@@ -16,8 +16,6 @@ https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="4K",贵州卫视4K
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 # === 央视 ===
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" response-time="1185ms",CCTV1
-http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="1" tvg-name="CCTV1" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" response-time="784ms",CCTV1
 http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="CCTV1" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" response-time="3967ms",CCTV1
@@ -30,8 +28,6 @@ http://104.152.209.49:8181/720p/cctv4k.m3u8
 http://104.152.209.49:8181/720p/cctv6.m3u8
 #EXTINF:-1 tvg-id="8" tvg-name="CCTV7" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" response-time="2240ms",CCTV7
 http://120.198.95.220:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" response-time="2781ms",CCTV8
-http://120.198.95.220:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="9" tvg-name="CCTV8" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" response-time="4467ms",CCTV8
 http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
 #EXTINF:-1 tvg-id="10" tvg-name="CCTV9" group-title="央视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" response-time="1844ms",CCTV9
@@ -109,10 +105,6 @@ http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/内蒙古卫视.png" response-time="1383ms",内蒙古卫视
 http://192.151.150.154/live/nmgws.m3u8
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="卫视" tvg-logo="https://live.fanmingming.com/tv/fenghuangzhongwen.png" response-time="474ms",凤凰中文
-http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="卫视" tvg-logo="https://live.fanmingming.com/tv/fenghuangzixun.png" response-time="560ms",凤凰资讯
-http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" response-time="756ms",北京卫视
 http://173.208.212.130:8181/720p/bjwshd.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" response-time="857ms",北京卫视
@@ -131,8 +123,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 http://107.150.60.122/live/scwshd.m3u8
 #EXTINF:-1 tvg-id="56" tvg-name="四川卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/四川卫视.png" response-time="2622ms",四川卫视
 http://45.192.97.170:8880/play/1555.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/天津卫视.png" response-time="887ms",天津卫视
-http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="39" tvg-name="天津卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/天津卫视.png" response-time="922ms",天津卫视
 http://124.90.45.52:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/宁夏卫视.png" response-time="973ms",宁夏卫视
@@ -191,12 +181,8 @@ http://192.151.150.154/live/jxwshd.m3u8
 http://219.147.245.238:25480/newlive/live/hls/93/live.m3u8
 #EXTINF:-1 tvg-id="45" tvg-name="河北卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png" response-time="1076ms",河北卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
-#EXTINF:-1 tvg-id="47" tvg-name="河南卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河南卫视.png" response-time="1048ms",河南卫视
-http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="47" tvg-name="河南卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河南卫视.png" response-time="1280ms",河南卫视
 http://114.241.110.52:85/tsfile/live/34/1034_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="47" tvg-name="河南卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河南卫视.png" response-time="1381ms",河南卫视
-http://120.198.95.220:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png" response-time="822ms",浙江卫视
 http://222.90.21.30:9901/hls/21/index.m3u8
 #EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" group-title="卫视" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" response-time="1272ms",浙江卫视
@@ -257,6 +243,10 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="46" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/黑龙江卫视.png" response-time="1034ms",黑龙江卫视
 http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="卫视",凤凰中文
+http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="卫视",凤凰资讯
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 # === 体育 ===
 #EXTINF:-1 tvg-id="ACCDN" tvg-name="ACCDN" group-title="体育" response-time="967ms",ACCDN
 https://raycom-accdn-firetv.amagi.tv/1080p-cc/index.m3u8
@@ -270,12 +260,8 @@ http://104.152.209.49:8181/720p/cctv5p.m3u8
 http://45.192.97.170:8880/play/1837.m3u8
 #EXTINF:-1 tvg-id="FIFA+" tvg-name="FIFA+" group-title="体育" response-time="1045ms",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV" tvg-name="FUEL TV" group-title="体育" response-time="1935ms",FUEL TV
-https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 #EXTINF:-1 tvg-id="FloRacing" tvg-name="FloRacing" group-title="体育" response-time="1111ms",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="MTRSPT1" tvg-name="MTRSPT1" group-title="体育" response-time="1053ms",MTRSPT1
-https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="NHLFAST" tvg-name="NHL FAST" group-title="体育" response-time="1021ms",NHL FAST
 https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Pac-12Insider" tvg-name="Pac-12 Insider" group-title="体育" response-time="1168ms",Pac-12 Insider
@@ -286,12 +272,8 @@ https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsGrid" tvg-name="SportsGrid" group-title="体育" response-time="981ms",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-id="TennisChannelInternational" tvg-name="Tennis Channel International" group-title="体育" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Tennis%20Channel%20International.png" response-time="2528ms",Tennis Channel International
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars" tvg-name="Trace Sport Stars" group-title="体育" response-time="1259ms",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour" tvg-name="World Poker Tour" group-title="体育" response-time="1395ms",World Poker Tour
-https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports" tvg-name="World of Freesports" group-title="体育" response-time="1260ms",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/1080p-en/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra" tvg-name="beIN Sports Xtra" group-title="体育" tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/168x168.png?type=color_onBlack" response-time="1014ms",beIN Sports Xtra
@@ -299,20 +281,10 @@ https://bein-xtra-bein.amagi.tv/playlistR1080p.m3u8
 # === 国际港澳台 ===
 #EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Arirang.png" response-time="1436ms",Arirang
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AstroAEC" tvg-name="Astro AEC" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AEC.png" response-time="1090ms",Astro AEC
-https://cdn3.indevs.in/stream/live/aec/
-#EXTINF:-1 tvg-id="AstroAOD" tvg-name="Astro AOD" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20AOD.png" response-time="761ms",Astro AOD
-https://cdn3.indevs.in/stream/live/aod/
-#EXTINF:-1 tvg-id="Astro欢喜台" tvg-name="Astro 欢喜台" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E6%AC%A2%E5%96%9C%E5%8F%B0.png" response-time="1033ms",Astro 欢喜台
-https://cdn3.indevs.in/stream/live/hxt/
-#EXTINF:-1 tvg-id="Astro爱奇艺" tvg-name="Astro 爱奇艺" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Astro%20%E7%88%B1%E5%A5%87%E8%89%BA.png" response-time="1035ms",Astro 爱奇艺
-https://cdn3.indevs.in/stream/live/iqiyi/
 #EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="1409ms",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="ChinaTravel" tvg-name="China Travel" group-title="国际港澳台" response-time="825ms",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="CourtTV" tvg-name="Court TV" group-title="国际港澳台" response-time="3522ms",Court TV
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="Documentary+" tvg-name="Documentary+" group-title="国际港澳台" response-time="1358ms",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="GustoTV" tvg-name="Gusto TV" group-title="国际港澳台" response-time="1326ms",Gusto TV
@@ -329,8 +301,6 @@ https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="TVBrics" tvg-name="TV Brics" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1730ms",TV Brics
 https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVBPlus" group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/TVBPlus.png" response-time="1183ms",TVBPlus
-https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-id="ThaiPBS" tvg-name="Thai PBS" group-title="国际港澳台" response-time="1873ms",Thai PBS
 https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFirst" tvg-name="The First" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="1280ms",The First
@@ -357,8 +327,6 @@ https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 #EXTINF:-1 tvg-id="苏州社会经济" tvg-name="苏州社会经济" group-title="地方" tvg-logo="https://epg.112114.xyz/logo/%E8%8B%8F%E5%B7%9E%E7%A4%BE%E4%BC%9A%E7%BB%8F%E6%B5%8E.png" response-time="1489ms",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 # === 影视娱乐 ===
-#EXTINF:-1 tvg-id="ActionHollywood" tvg-name="Action Hollywood" group-title="影视娱乐" response-time="2510ms",Action Hollywood
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="CWForever" tvg-name="CW Forever" group-title="影视娱乐" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9418a5d-f191-4b8a-bf3a-2eda3d2cd137/PLEX_CWFOREVER_UPDATEDLOGO_RDX.png" response-time="1399ms",CW Forever
 https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
 #EXTINF:-1 tvg-id="CWGold" tvg-name="CW Gold" group-title="影视娱乐" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e03763f1-e83b-46f1-aaaa-8052d316bbc9/PLEX_CWGOLD_UPDATEDLOGO_RDX.png" response-time="1753ms",CW Gold
@@ -375,14 +343,10 @@ https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8
 #EXTINF:-1 tvg-id="LG1" tvg-name="LG 1" group-title="影视娱乐" response-time="3635ms",LG 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-id="LG1Film" tvg-name="LG 1 Film" group-title="影视娱乐" response-time="1598ms",LG 1 Film
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-id="LG1Spotlight" tvg-name="LG 1 Spotlight" group-title="影视娱乐" response-time="1363ms",LG 1 Spotlight
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-id="MediasetItalia" tvg-name="Mediaset Italia" group-title="影视娱乐" response-time="1015ms",Mediaset Italia
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
-#EXTINF:-1 tvg-id="MovieSphere" tvg-name="MovieSphere" group-title="影视娱乐" response-time="1234ms",MovieSphere
-https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="MysteryTV" tvg-name="Mystery TV" group-title="影视娱乐" response-time="1874ms",Mystery TV
 https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="MytimeMovie" tvg-name="Mytime Movie" group-title="影视娱乐" response-time="1697ms",Mytime Movie
@@ -405,14 +369,10 @@ https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/
 https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneDragons'Den" tvg-name="Sony One Dragons' Den" group-title="影视娱乐" response-time="1000ms",Sony One Dragons' Den
 https://5dae1f2dfec54d8f9992b7d2ac0bc627.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-810-UK-SONYONEDRAGONSDEN-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyOneFAVES" tvg-name="Sony One FAVES" group-title="影视娱乐" response-time="1100ms",Sony One FAVES
-https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-id="ThrillerTV" tvg-name="Thriller TV" group-title="影视娱乐" response-time="1096ms",Thriller TV
 https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-id="TotalmusicConcerts" tvg-name="Totalmusic Concerts" group-title="影视娱乐" response-time="1022ms",Totalmusic Concerts
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="WipeoutXtra" tvg-name="Wipeout Xtra" group-title="影视娱乐" response-time="964ms",Wipeout Xtra
-https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" group-title="影视娱乐" tvg-logo="https://epg.112114.xyz/logo/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png" response-time="3207ms",重温经典
 http://8.138.7.223/tv/cwjd.php
 # === 少儿卡通 ===
@@ -425,8 +385,6 @@ https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" group-title="新闻财经" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CNA.png" response-time="912ms",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 tvg-id="GBNews" tvg-name="GB News" group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/GB%20News.png" response-time="919ms",GB News
-https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="GlobalNews" tvg-name="Global News" group-title="新闻财经" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Global%20News.png" response-time="1011ms",Global News
 https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
 #EXTINF:-1 tvg-id="NEWS1" tvg-name="NEWS1" group-title="新闻财经" response-time="1444ms",NEWS1
