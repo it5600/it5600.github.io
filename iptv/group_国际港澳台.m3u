@@ -1,33 +1,34 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
-#EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Arirang.png" response-time="1436ms",Arirang
+# 分组: 国际港澳台 (16 条)
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/Arirang.png" response-time="244ms",Arirang
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="1409ms",CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="ChinaTravel" tvg-name="China Travel" group-title="国际港澳台" response-time="825ms",China Travel
+#EXTINF:-1 group-title="国际港澳台" response-time="418ms",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="Documentary+" tvg-name="Documentary+" group-title="国际港澳台" response-time="1358ms",Documentary+
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/CNN.png" response-time="178ms",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="国际港澳台" response-time="303ms",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="GustoTV" tvg-name="Gusto TV" group-title="国际港澳台" response-time="1326ms",Gusto TV
+#EXTINF:-1 group-title="国际港澳台" response-time="206ms",Gusto TV
 https://dbrb49pjoymg4.cloudfront.net/10001/99991328/hls/playlist.m3u8?ads.xumo_channelId=99991328
-#EXTINF:-1 tvg-id="HistoryHit" tvg-name="History Hit" group-title="国际港澳台" response-time="1059ms",History Hit
+#EXTINF:-1 group-title="国际港澳台" response-time="193ms",History Hit
 https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="InTravel" tvg-name="InTravel" group-title="国际港澳台" response-time="1819ms",InTravel
-https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
-#EXTINF:-1 tvg-id="InsideOutside" tvg-name="Inside Outside" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Inside%20Outside.png" response-time="1290ms",Inside Outside
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Inside%20Outside.png" response-time="127ms",Inside Outside
 https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
-#EXTINF:-1 tvg-id="NASA+" tvg-name="NASA+" group-title="国际港澳台" response-time="1315ms",NASA+
+#EXTINF:-1 group-title="国际港澳台" response-time="437ms",InTravel
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
+#EXTINF:-1 group-title="国际港澳台" response-time="211ms",NASA+
 https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8
-#EXTINF:-1 tvg-id="RTDocumentary" tvg-name="RT Documentary" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20Documentary.png" response-time="1888ms",RT Documentary
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/RT%20Documentary.png" response-time="1352ms",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="TVBrics" tvg-name="TV Brics" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1730ms",TV Brics
-https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ThaiPBS" tvg-name="Thai PBS" group-title="国际港澳台" response-time="1873ms",Thai PBS
+#EXTINF:-1 group-title="国际港澳台" response-time="656ms",Thai PBS
 https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
-#EXTINF:-1 tvg-id="TheFirst" tvg-name="The First" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="1280ms",The First
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/The%20First.png" response-time="169ms",The First
 https://thefirst-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WION" tvg-name="WION" group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/WION.png" response-time="796ms",WION
-https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 tvg-id="WildEarth" tvg-name="WildEarth" group-title="国际港澳台" response-time="1921ms",WildEarth
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/TV%20Brics.png" response-time="1187ms",TV Brics
+https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="国际港澳台" response-time="168ms",WildEarth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1 tvg-id="大立电视台" tvg-name="大立电视台" group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%AB%8B%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="954ms",大立电视台
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/WION.png" response-time="110ms",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 group-title="国际港澳台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%AB%8B%E7%94%B5%E8%A7%86%E5%8F%B0.png" response-time="580ms",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8

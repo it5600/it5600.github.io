@@ -1,18 +1,22 @@
 {
-  "generated_at": "2026-12-24T08:12:54+00:00",
-  "channels": 124,
-  "streams": 191,
-  "alive": 191,
-  "note": "2026-12-24梳理: 剔除死源23(CCTV1,CCTV8,凤凰中文,凤凰资讯,天津卫视,河南卫视,河南卫视,FUEL TV,MTRSPT1,Tennis Channel International,World Poker Tour,Astro AEC,Astro AOD,Astro 欢喜台,Astro 爱奇艺,Court TV,TVBPlus,Action Hollywood,LG 1 Film,MovieSphere,Sony One FAVES,Wipeout Xtra,GB News),错台/黑名单0,补充2(凤凰中文,凤凰资讯),全灭未补回['FUEL TV', 'MTRSPT1', 'Tennis Channel International', 'World Poker Tour', 'Astro AEC', 'Astro AOD', 'Astro 欢喜台', 'Astro 爱奇艺', 'Court TV', 'TVBPlus', 'Action Hollywood', 'LG 1 Film', 'MovieSphere', 'Sony One FAVES', 'Wipeout Xtra', 'GB News']",
+  "generated_at": "2026-12-25T10:05:07.165457+08:00",
+  "channels": 142,
+  "channels_4k": 3,
+  "streams": 243,
+  "alive": 229,
+  "avg_alive_ms": 764,
+  "probe_enabled": true,
   "groups": {
-    "4K": 6,
-    "央视": 28,
-    "卫视": 87,
-    "体育": 15,
+    "4K": 3,
+    "央视": 17,
+    "卫视": 37,
+    "体育": 13,
     "国际港澳台": 16,
-    "地方": 7,
-    "影视娱乐": 24,
-    "少儿卡通": 1,
-    "新闻财经": 7
-  }
+    "地方": 11,
+    "影视娱乐": 33,
+    "少儿卡通": 2,
+    "新闻财经": 10,
+    "其他": 0
+  },
+  "errors": []
 }
