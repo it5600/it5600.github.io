@@ -95,3 +95,9 @@ http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=
 http://114.241.110.52:85/tsfile/live/37/1037_1.m3u8?key=txiptv
 # 2026-12-25 梳理剔除死源/错台1条
 http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za
+# 2026-12-26 梳理剔除死源/错台1条
+http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+# 2026-12-27 梳理剔除死源/错台1条
+http://45.192.97.170:8880/play/1847.m3u8
+# 2026-12-28 梳理剔除死源/错台1条
+http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
