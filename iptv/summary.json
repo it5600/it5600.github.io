@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T09:09:06.542777+08:00",
+  "generated_at": "2026-12-28T09:54:05.061459+08:00",
   "channels": 139,
   "channels_4k": 3,
   "streams": 244,
-  "alive": 229,
-  "avg_alive_ms": 622,
+  "alive": 230,
+  "avg_alive_ms": 884,
   "probe_enabled": true,
   "groups": {
     "4K": 3,
-    "央视": 19,
+    "央视": 21,
     "卫视": 35,
     "体育": 13,
     "国际港澳台": 16,
